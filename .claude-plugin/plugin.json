@@ -1,0 +1,10 @@
+{
+    "name": "cli-builder",
+    "description": "A skill for building Node.js CLI tools, with Context7 docs over MCP",
+    "version": "1.0.0",
+    "author": {
+        "name": "Samuel"
+    },
+    "repository": "",
+    "license": "MIT"
+}
