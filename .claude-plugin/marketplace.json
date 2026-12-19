@@ -1,0 +1,14 @@
+{
+    "name": "cli-builder-marketplace",
+    "description": "Plugins from CBC workshop",
+    "owner": {
+        "name": "Samuel"
+    },
+    "plugins": [
+        {
+            "name": "cli-builder",
+            "source": "./",
+            "description": "Node.js CLI convention skill with Context7 MCP"
+        }
+    ]
+}
